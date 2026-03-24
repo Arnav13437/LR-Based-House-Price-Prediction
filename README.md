@@ -41,3 +41,5 @@ To run the interactive web interface on your `localhost`:
 ```bash
 streamlit run frontend.py
 ```
+
+well,enjoy the ml project
